@@ -8,4 +8,4 @@ To see more information about why this is deprecated on Windows, please see http
 
 Here's what it'll look like in vNext. Please note: This is a deprecation (however we have not removed all functionality yet). In a future release, we will completely remove the ability to attach a vSwitch to an LBFO team.
 
-[![Link to LBFO Block Video](http://img.youtube.com/vi/sR6-1T6iBNM/0.jpg)](https://www.youtube.com/embed/sR6-1T6iBNM)
+[![Azure Stack HCI: vSwitch on LBFO Block](http://img.youtube.com/vi/sR6-1T6iBNM/0.jpg)](http://www.youtube.com/watch?v=sR6-1T6iBNM "Azure Stack HCI: vSwitch on LBFO Block")
